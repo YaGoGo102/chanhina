@@ -2,7 +2,7 @@ server_connect_timeout: 5000
 enforce_secure_profile: false
 forge_support: true
 player_limit: -1
-ip_forward: true
+log_pings: true
 permissions:
   default:
   - bungeecord.command.server
@@ -18,6 +18,8 @@ permissions:
 timeout: 30000
 log_commands: false
 online_mode: false
+disabled_commands:
+- disabledcommandhere
 servers:
   lobby:
     motd: '&1Just another Waterfall - Forced Host'
@@ -39,10 +41,8 @@ listeners:
   max_players: 99
   tab_size: 60
   force_default_server: false
-log_pings: true
 remote_ping_timeout: 5000
-disabled_commands:
-- disabledcommandhere
+ip_forward: true
 network_compression_threshold: 256
 reject_transfers: false
 remote_ping_cache: -1
